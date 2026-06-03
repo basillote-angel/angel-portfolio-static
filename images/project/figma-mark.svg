@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="figmaTitle">
+  <title id="figmaTitle">Figma</title>
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <g transform="translate(128 76)">
+    <path fill="#f24e1e" d="M84 0c46.4 0 84 37.6 84 84s-37.6 84-84 84H0V84C0 37.6 37.6 0 84 0Z"/>
+    <path fill="#ff7262" d="M0 168h84c46.4 0 84 37.6 84 84s-37.6 84-84 84S0 298.4 0 252v-84Z"/>
+    <path fill="#a259ff" d="M0 0h84v168H0V0Z"/>
+    <path fill="#1abcfe" d="M168 168c46.4 0 84 37.6 84 84s-37.6 84-84 84-84-37.6-84-84 37.6-84 84-84Z"/>
+    <path fill="#0acf83" d="M0 336h84c46.4 0 84 37.6 84 84s-37.6 84-84 84S0 466.4 0 420v-84Z"/>
+  </g>
+</svg>

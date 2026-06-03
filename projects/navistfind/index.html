@@ -1,0 +1,935 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <script>
+            (function () {
+                const storageKey = 'portfolio-theme';
+                const stored = localStorage.getItem(storageKey);
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                const theme = stored === 'light' || stored === 'dark'
+                    ? stored
+                    : (prefersLight ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            })();
+        </script>
+        <title>NAVISTFIND | Angel Rose Basillote</title>
+        <meta name="description" content="An AI-powered lost-and-found platform for Carmen National High School with NLP item matching, admin workflows, and AR campus navigation.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="../navistfind/index.html">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="NAVISTFIND | Angel Rose Basillote">
+        <meta property="og:description" content="An AI-powered lost-and-found platform for Carmen National High School with NLP item matching, admin workflows, and AR campus navigation.">
+        <meta property="og:image" content="/images/project/navistfind logo.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="NAVISTFIND | Angel Rose Basillote">
+        <meta name="twitter:description" content="An AI-powered lost-and-found platform for Carmen National High School with NLP item matching, admin workflows, and AR campus navigation.">
+        <meta name="twitter:image" content="/images/project/navistfind logo.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap"
+            rel="stylesheet"
+        >
+        <link rel="preload" as="style" href="../../build/assets/app-CosTWDnS.css" /><link rel="modulepreload" as="script" href="../../build/assets/app-Kvi1NVG-.js" /><link rel="stylesheet" href="../../build/assets/app-CosTWDnS.css" /><script type="module" src="../../build/assets/app-Kvi1NVG-.js"></script>    </head>
+    <body class="bg-[var(--color-bg)] text-[var(--color-text)] antialiased">
+        <div class="reload-curtain" aria-hidden="true">
+            <span class="curtain-bar"></span>
+            <span class="curtain-bar"></span>
+            <span class="curtain-bar"></span>
+            <span class="curtain-bar"></span>
+            <span class="curtain-bar"></span>
+            <span class="curtain-bar"></span>
+        </div>
+
+        <div class="site-shell">
+            <header class="project-detail-nav fixed inset-x-0 top-0 z-50">
+        <div class="project-detail-nav__inner">
+            <div class="project-detail-nav__bar mx-auto flex w-full max-w-7xl items-center justify-between gap-2">
+                <a href="../../index.html#projects" class="project-detail-nav__back glass-card lg:hidden">
+                    <span aria-hidden="true">&larr;</span>
+                    <span>Projects</span>
+                </a>
+                <nav class="project-detail-nav__crumbs glass-card hidden min-w-0 lg:flex lg:flex-1" aria-label="Breadcrumb">
+                    <a href="../../index.html#home" class="project-detail-nav__link">Portfolio</a>
+                    <span class="project-detail-nav__sep" aria-hidden="true">/</span>
+                    <a href="../../index.html#projects" class="project-detail-nav__link">Projects</a>
+                    <span class="project-detail-nav__sep" aria-hidden="true">/</span>
+                    <span class="project-detail-nav__current">NAVISTFIND</span>
+                </nav>
+                <div class="project-detail-nav__actions shrink-0">
+                    <button
+    type="button"
+    class="theme-toggle"
+    data-theme-toggle
+    aria-pressed="true"
+    aria-label="Switch to light mode"
+>
+    <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12m0-16h1.5V2H12v2m0 18h1.5V22H12v-2M4.22 4.22l1.06 1.06L4.22 6.34 3.16 5.28zm15.56 15.56 1.06 1.06 1.06-1.06-1.06-1.06zm0-13.12 1.06-1.06 1.06 1.06-1.06 1.06zM4.22 19.78l1.06-1.06L4.22 17.66 3.16 18.72zM2 12h2v1.5H2zm18 0h2v1.5h-2z"/>
+    </svg>
+    <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a7 7 0 0 1-8.9-8.9A9 9 0 0 0 12 3"/>
+    </svg>
+</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="project-detail-page">
+        <div class="project-detail-page__frame">
+            <div class="project-case-study mx-auto max-w-7xl min-w-0">
+                <header class="project-doc-header" data-reveal>
+                    <p class="project-doc-header__type">Capstone Case Study</p>
+                    <div class="project-doc-header__rule" aria-hidden="true"></div>
+                    <div class="project-doc-header__hero glass-card">
+                        <div class="project-doc-header__grid">
+                            <div class="project-doc-header__brand">
+                                <div class="project-doc-header__logo-wrap">
+                                    <img src="../../images/project/navistfind logo.png" alt="NAVISTFIND logo" class="project-doc-header__logo">
+                                </div>
+                                <span class="project-doc-header__tag">Capstone</span>
+                            </div>
+                            <div class="project-doc-header__content">
+                                <p class="project-doc-header__institution">Davao del Norte State College · Institute of Computing</p>
+                                <h1 class="project-doc-header__title">NAVISTFIND</h1>
+                                <p class="project-doc-header__subtitle">Lost and Found Recommendation System Using Natural Language Processing with Augmented Reality Campus Navigation</p>
+
+                                <dl class="project-doc-facts">
+                                    <div class="project-doc-facts__item">
+                                        <dt>Deployment Site</dt>
+                                        <dd>Carmen National High School (CNHS)</dd>
+                                    </div>
+                                    <div class="project-doc-facts__item">
+                                        <dt>Methodology</dt>
+                                        <dd>Agile Scrum</dd>
+                                    </div>
+                                    <div class="project-doc-facts__item">
+                                        <dt>Academic Year</dt>
+                                        <dd>2026</dd>
+                                    </div>
+                                </dl>
+
+                                <div class="project-doc-stack">
+                                                                            <span class="project-doc-stack__pill">Flutter</span>
+                                                                            <span class="project-doc-stack__pill">Laravel</span>
+                                                                            <span class="project-doc-stack__pill">FastAPI</span>
+                                                                            <span class="project-doc-stack__pill">Unity / ARCore</span>
+                                                                            <span class="project-doc-stack__pill">MySQL</span>
+                                                                            <span class="project-doc-stack__pill">TF-IDF / NLP</span>
+                                                                            <span class="project-doc-stack__pill">Tailwind CSS</span>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="project-case-study__layout mt-8 sm:mt-12 lg:mt-14">
+                    <aside class="project-toc glass-card" aria-label="Page sections">
+                        <p class="project-toc__label">Contents</p>
+                        <ol class="project-toc__list">
+                                                            <li>
+                                    <a href="#overview" class="project-toc__link">Overview</a>
+                                </li>
+                                                            <li>
+                                    <a href="#preview" class="project-toc__link">System Preview</a>
+                                </li>
+                                                            <li>
+                                    <a href="#objectives" class="project-toc__link">Objectives of the Study</a>
+                                </li>
+                                                            <li>
+                                    <a href="#architecture" class="project-toc__link">System Architecture</a>
+                                </li>
+                                                            <li>
+                                    <a href="#repositories" class="project-toc__link">Source Code Repositories</a>
+                                </li>
+                                                            <li>
+                                    <a href="#process" class="project-toc__link">Development Process</a>
+                                </li>
+                                                            <li>
+                                    <a href="#journey" class="project-toc__link">Capstone Journey</a>
+                                </li>
+                                                            <li>
+                                    <a href="#team" class="project-toc__link">Development Team</a>
+                                </li>
+                                                            <li>
+                                    <a href="#keywords" class="project-toc__link">Index Keywords</a>
+                                </li>
+                                                    </ol>
+                    </aside>
+
+                    <div class="project-case-study__main min-w-0">
+                                                    <div class="project-key-points glass-card" data-reveal>
+                                <p class="project-key-points__label">Key System Capabilities</p>
+                                <ol class="project-key-points__list">
+                                                                            <li>
+                                            <strong>NLP Item Matching</strong>
+                                            <span>TF-IDF with cosine similarity matches lost and found reports even when descriptions differ.</span>
+                                        </li>
+                                                                            <li>
+                                            <strong>AR Campus Navigation</strong>
+                                            <span>Unity + ARCore guides users to claim areas and collection points inside the campus.</span>
+                                        </li>
+                                                                            <li>
+                                            <strong>Mobile + Admin Portal</strong>
+                                            <span>Flutter app for students and a Laravel dashboard for staff to review claims and records.</span>
+                                        </li>
+                                                                            <li>
+                                            <strong>Deployed on Site</strong>
+                                            <span>Six-week pilot at CNHS for posting, recommendations, claims, and navigation support.</span>
+                                        </li>
+                                                                    </ol>
+                            </div>
+                        
+                        <section
+    class="project-section mt-12"
+     id="overview"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">I</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Project Overview</h2>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-prose glass-card">
+                                <p class="project-prose__label">Abstract</p>
+                                <p class="project-prose__text">Lost-and-found services in educational institutions are often managed manually, resulting in delayed item recovery, vague item descriptions, inefficient record management, and a high number of unclaimed belongings. At Carmen National High School, the absence of a dedicated digital platform and campus navigation support further complicated reporting, matching, claiming, and retrieval. NAVISTFIND addresses these challenges with an integrated system that combines AI, NLP, and AR.</p>
+                                                                    <p class="project-prose__text">During model evaluation, TF-IDF, Word2Vec, and Sentence-BERT were compared for item-matching performance. Based on retrieval accuracy and processing efficiency, TF-IDF with text preprocessing and cosine similarity was selected for deployment.</p>
+                                                                    <p class="project-prose__text">The platform consists of a Flutter-based mobile application for students, a Laravel-based web administration dashboard for claim and item management, a FastAPI-based AI recommendation service, and a Unity ARCore navigation module for campus wayfinding.</p>
+                                                                    <p class="project-prose__text">NAVISTFIND was deployed for six weeks to support item posting, recommendation generation, claim submission, administrative review, and navigation to relevant locations, improving organization and accessibility compared with the previous manual process.</p>
+                                                            </div>
+    </div>
+</section>
+
+                                                    <section
+    class="project-section mt-14"
+     id="preview"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">II</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">System Preview</h2>
+                            <p class="project-section__lead">Documented interfaces of the deployed mobile application and administrative web portal.</p>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-showcase-grid">
+                                                                                                                    <figure class="project-showcase-card glass-card project-showcase-card--portrait">
+                                            <div class="project-showcase-card__label-bar">
+                                                <span class="project-showcase-card__fig">Figure 1</span>
+                                                <span class="project-showcase-card__name">Mobile Application</span>
+                                            </div>
+                                            <div class="project-showcase-image-shell">
+                                                <div class="project-showcase-card__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-showcase-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/navistfind app.jpg"
+    data-title="Mobile Application"
+    data-caption="Flutter-based student app for reporting lost items, viewing AI recommendations, and starting AR campus navigation."
+    aria-label="View Mobile Application: Mobile Application"
+>
+    <img
+                                                            src="../../images/project/navistfind app.jpg"
+                                                            alt="Mobile Application"
+                                                            class="project-showcase-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                            </div>
+                                            <figcaption class="project-showcase-caption">
+                                                <p>Flutter-based student app for reporting lost items, viewing AI recommendations, and starting AR campus navigation.</p>
+                                            </figcaption>
+                                        </figure>
+                                                                                                                    <figure class="project-showcase-card glass-card project-showcase-card--portrait">
+                                            <div class="project-showcase-card__label-bar">
+                                                <span class="project-showcase-card__fig">Figure 2</span>
+                                                <span class="project-showcase-card__name">AR Campus Navigation</span>
+                                            </div>
+                                            <div class="project-showcase-image-shell">
+                                                <div class="project-showcase-card__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-showcase-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/ar navigation.png"
+    data-title="AR Campus Navigation"
+    data-caption="Unity and ARCore module guiding users through the campus to claim areas and collection points in real time."
+    aria-label="View AR Campus Navigation: AR Campus Navigation"
+>
+    <img
+                                                            src="../../images/project/ar navigation.png"
+                                                            alt="AR Campus Navigation"
+                                                            class="project-showcase-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                            </div>
+                                            <figcaption class="project-showcase-caption">
+                                                <p>Unity and ARCore module guiding users through the campus to claim areas and collection points in real time.</p>
+                                            </figcaption>
+                                        </figure>
+                                                                                                                    <figure class="project-showcase-card glass-card project-showcase-card--wide">
+                                            <div class="project-showcase-card__label-bar">
+                                                <span class="project-showcase-card__fig">Figure 3</span>
+                                                <span class="project-showcase-card__name">Admin Web Dashboard</span>
+                                            </div>
+                                            <div class="project-showcase-image-shell">
+                                                <div class="project-showcase-card__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-showcase-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/navistfind admin.png"
+    data-title="Admin Web Dashboard"
+    data-caption="Laravel admin portal for managing lost and found records, reviewing claims, and monitoring system analytics."
+    aria-label="View Admin Web Dashboard: Admin Web Dashboard"
+>
+    <img
+                                                            src="../../images/project/navistfind admin.png"
+                                                            alt="Admin Web Dashboard"
+                                                            class="project-showcase-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                            </div>
+                                            <figcaption class="project-showcase-caption">
+                                                <p>Laravel admin portal for managing lost and found records, reviewing claims, and monitoring system analytics.</p>
+                                            </figcaption>
+                                        </figure>
+                                                                    </div>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="objectives"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">III</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Objectives of the Study</h2>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <ol class="project-objectives glass-card">
+                                                                            <li>Develop an integrated NLP-powered lost-and-found system with AI recommender and AR campus navigation for Carmen National High School.</li>
+                                                                            <li>Integrate an AI-powered content-based recommender system for intelligent matching.</li>
+                                                                            <li>Implement an AR-based campus navigation feature to assist users within the school premises.</li>
+                                                                            <li>Develop a module for reporting lost items and enabling administrators to manage them.</li>
+                                                                            <li>Provide system analytics such as item posts and successful match statistics to monitor effectiveness and usage.</li>
+                                                                            <li>Train and test TF-IDF, Word2Vec, and SBERT to determine the most accurate and efficient models for matching.</li>
+                                                                    </ol>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="architecture"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">IV</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">System Architecture</h2>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-architecture-stack">
+                                                                            <article class="project-architecture-layer glass-card">
+                                            <div class="project-architecture-layer__head">
+                                                <span class="project-architecture-layer__level">Layer 1</span>
+                                                <h3>Client Layer</h3>
+                                            </div>
+                                            <p>Flutter mobile app for students, Laravel Blade web dashboard for administrators, and Unity + ARCore module for spatial navigation.</p>
+                                        </article>
+                                                                            <article class="project-architecture-layer glass-card">
+                                            <div class="project-architecture-layer__head">
+                                                <span class="project-architecture-layer__level">Layer 2</span>
+                                                <h3>API Gateway</h3>
+                                            </div>
+                                            <p>Laravel REST backend for authentication, business rules, HTTP routing, and coordination between clients and services.</p>
+                                        </article>
+                                                                            <article class="project-architecture-layer glass-card">
+                                            <div class="project-architecture-layer__head">
+                                                <span class="project-architecture-layer__level">Layer 3</span>
+                                                <h3>Services Layer</h3>
+                                            </div>
+                                            <p>FastAPI AI service with TF-IDF text matching for recommendations, plus email and notification support for claim-related communication.</p>
+                                        </article>
+                                                                            <article class="project-architecture-layer glass-card">
+                                            <div class="project-architecture-layer__head">
+                                                <span class="project-architecture-layer__level">Layer 4</span>
+                                                <h3>Data Layer</h3>
+                                            </div>
+                                            <p>MySQL via Eloquent ORM for transactional records and S3-compatible storage for images and media assets.</p>
+                                        </article>
+                                                                    </div>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="repositories"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">V</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Source Code Repositories</h2>
+                            <p class="project-section__lead">NAVISTFIND is split into three repositories for the mobile client, Laravel backend, and AI recommendation service.</p>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="space-y-10">
+                                                                            <div>
+                                            
+                                            <div class="project-repos-grid">
+                                                                                                                                                        <article class="project-repo-card glass-card">
+                                                                                                                    <div class="project-showcase-image-shell project-showcase-image-shell--compact mb-5">
+                                                                <div class="project-showcase-card__media project-showcase-card__media--brand">
+                                                                                                                                            <span class="project-repo-card__platform">
+                                                                            GitHub
+                                                                        </span>
+                                                                                                                                        <img
+                                                                        src="../../images/project/github-mark.svg"
+                                                                        alt="Mobile Application on GitHub"
+                                                                        class="project-showcase-image project-showcase-image--brand"
+                                                                        loading="lazy"
+                                                                        decoding="async"
+                                                                    >
+                                                                </div>
+                                                            </div>
+                                                                                                                <div class="project-repo-card__head">
+                                                            <p class="project-repo-card__role">Client · Flutter</p>
+                                                            <h3 class="project-repo-card__title">Mobile Application</h3>
+                                                        </div>
+                                                        <p class="project-repo-card__copy">Student-facing Android app for reporting lost items, viewing AI recommendations, and launching AR campus navigation.</p>
+                                                                                                                    <div class="project-repo-card__stack">
+                                                                                                                                    <span class="project-doc-stack__pill">Flutter</span>
+                                                                                                                                    <span class="project-doc-stack__pill">Dart</span>
+                                                                                                                                    <span class="project-doc-stack__pill">Unity / ARCore</span>
+                                                                                                                            </div>
+                                                                                                                <a
+                                                            href="https://github.com/basillote-angel/navistfind"
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            class="project-repo-card__link"
+                                                        >
+                                                            View on GitHub
+                                                            <span aria-hidden="true">&nearr;</span>
+                                                        </a>
+                                                    </article>
+                                                                                                                                                        <article class="project-repo-card glass-card">
+                                                                                                                    <div class="project-showcase-image-shell project-showcase-image-shell--compact mb-5">
+                                                                <div class="project-showcase-card__media project-showcase-card__media--brand">
+                                                                                                                                            <span class="project-repo-card__platform">
+                                                                            GitHub
+                                                                        </span>
+                                                                                                                                        <img
+                                                                        src="../../images/project/github-mark.svg"
+                                                                        alt="Server &amp; Admin Portal on GitHub"
+                                                                        class="project-showcase-image project-showcase-image--brand"
+                                                                        loading="lazy"
+                                                                        decoding="async"
+                                                                    >
+                                                                </div>
+                                                            </div>
+                                                                                                                <div class="project-repo-card__head">
+                                                            <p class="project-repo-card__role">Backend · Laravel</p>
+                                                            <h3 class="project-repo-card__title">Server &amp; Admin Portal</h3>
+                                                        </div>
+                                                        <p class="project-repo-card__copy">REST API, authentication, claim workflows, admin dashboard, and database integration for the full platform.</p>
+                                                                                                                    <div class="project-repo-card__stack">
+                                                                                                                                    <span class="project-doc-stack__pill">Laravel</span>
+                                                                                                                                    <span class="project-doc-stack__pill">PHP</span>
+                                                                                                                                    <span class="project-doc-stack__pill">MySQL</span>
+                                                                                                                                    <span class="project-doc-stack__pill">Blade</span>
+                                                                                                                            </div>
+                                                                                                                <a
+                                                            href="https://github.com/basillote-angel/campus-nav"
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            class="project-repo-card__link"
+                                                        >
+                                                            View on GitHub
+                                                            <span aria-hidden="true">&nearr;</span>
+                                                        </a>
+                                                    </article>
+                                                                                                                                                        <article class="project-repo-card glass-card">
+                                                                                                                    <div class="project-showcase-image-shell project-showcase-image-shell--compact mb-5">
+                                                                <div class="project-showcase-card__media project-showcase-card__media--brand">
+                                                                                                                                            <span class="project-repo-card__platform">
+                                                                            GitHub
+                                                                        </span>
+                                                                                                                                        <img
+                                                                        src="../../images/project/github-mark.svg"
+                                                                        alt="AI Recommendation Service on GitHub"
+                                                                        class="project-showcase-image project-showcase-image--brand"
+                                                                        loading="lazy"
+                                                                        decoding="async"
+                                                                    >
+                                                                </div>
+                                                            </div>
+                                                                                                                <div class="project-repo-card__head">
+                                                            <p class="project-repo-card__role">Microservice · FastAPI</p>
+                                                            <h3 class="project-repo-card__title">AI Recommendation Service</h3>
+                                                        </div>
+                                                        <p class="project-repo-card__copy">Python service for TF-IDF text matching, similarity scoring, and lost-and-found item recommendations.</p>
+                                                                                                                    <div class="project-repo-card__stack">
+                                                                                                                                    <span class="project-doc-stack__pill">FastAPI</span>
+                                                                                                                                    <span class="project-doc-stack__pill">Python</span>
+                                                                                                                                    <span class="project-doc-stack__pill">TF-IDF / NLP</span>
+                                                                                                                            </div>
+                                                                                                                <a
+                                                            href="https://github.com/basillote-angel/navistfind-ai-service"
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            class="project-repo-card__link"
+                                                        >
+                                                            View on GitHub
+                                                            <span aria-hidden="true">&nearr;</span>
+                                                        </a>
+                                                    </article>
+                                                                                            </div>
+                                        </div>
+                                                                    </div>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="process"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">VI</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Development Process</h2>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-prose glass-card">
+                                                                            <p class="project-prose__text">The system was built iteratively using Agile Scrum, with sprints covering planning, design, development, testing, and deployment.</p>
+                                                                            <p class="project-prose__text">Design artifacts included ERD, DFD, use case diagrams, and Figma UI mockups. Backend work covered database setup, API endpoints, and authentication; frontend work implemented interfaces and integrated features across modules.</p>
+                                                                            <p class="project-prose__text">Lost-and-found and AR navigation were developed as separate modules to follow separation of concerns and keep real-time AR rendering from affecting core platform performance.</p>
+                                                                    </div>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="journey"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">VII</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Capstone Journey</h2>
+                            <p class="project-section__lead">Formal milestones from proposal defense through organizational deployment.</p>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <ol class="project-timeline">
+                                                                            <li class="project-timeline__item glass-card" data-reveal style="--reveal-delay: 0s">
+                                            <div class="project-timeline__marker">
+                                                <span class="project-timeline__phase">01</span>
+                                            </div>
+                                            <div class="project-timeline__content">
+                                                <div class="project-timeline__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-timeline-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/title defense.jpg"
+    data-title="Title Defense"
+    data-caption="Presented and defended the capstone title before the panel at DNSC Institute of Computing."
+    aria-label="View Title Defense: Title Defense"
+>
+    <img
+                                                            src="../../images/project/title defense.jpg"
+                                                            alt="Title Defense"
+                                                            class="project-timeline-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                                <div class="project-timeline__copy">
+                                                    <h3>Title Defense</h3>
+                                                    <p>Presented and defended the capstone title before the panel at DNSC Institute of Computing.</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                                                            <li class="project-timeline__item glass-card" data-reveal style="--reveal-delay: 0.05s">
+                                            <div class="project-timeline__marker">
+                                                <span class="project-timeline__phase">02</span>
+                                            </div>
+                                            <div class="project-timeline__content">
+                                                <div class="project-timeline__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-timeline-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/outline defense.jpg"
+    data-title="Outline Defense"
+    data-caption="Shared system scope, methodology, and planned modules for faculty review and refinement."
+    aria-label="View Outline Defense: Outline Defense"
+>
+    <img
+                                                            src="../../images/project/outline defense.jpg"
+                                                            alt="Outline Defense"
+                                                            class="project-timeline-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                                <div class="project-timeline__copy">
+                                                    <h3>Outline Defense</h3>
+                                                    <p>Shared system scope, methodology, and planned modules for faculty review and refinement.</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                                                            <li class="project-timeline__item glass-card" data-reveal style="--reveal-delay: 0.1s">
+                                            <div class="project-timeline__marker">
+                                                <span class="project-timeline__phase">03</span>
+                                            </div>
+                                            <div class="project-timeline__content">
+                                                <div class="project-timeline__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-timeline-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/pre deployment defense.jpg"
+    data-title="Pre-Deployment Defense"
+    data-caption="Demonstrated the near-complete system, deployment plan, and readiness for pilot implementation at CNHS."
+    aria-label="View Pre-Deployment Defense: Pre-Deployment Defense"
+>
+    <img
+                                                            src="../../images/project/pre deployment defense.jpg"
+                                                            alt="Pre-Deployment Defense"
+                                                            class="project-timeline-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                                <div class="project-timeline__copy">
+                                                    <h3>Pre-Deployment Defense</h3>
+                                                    <p>Demonstrated the near-complete system, deployment plan, and readiness for pilot implementation at CNHS.</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                                                            <li class="project-timeline__item glass-card" data-reveal style="--reveal-delay: 0.15s">
+                                            <div class="project-timeline__marker">
+                                                <span class="project-timeline__phase">04</span>
+                                            </div>
+                                            <div class="project-timeline__content">
+                                                <div class="project-timeline__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-timeline-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/final defense.jpg"
+    data-title="Final Defense"
+    data-caption="Presented evaluation results, deployment outcomes, and conclusions from the six-week pilot run."
+    aria-label="View Final Defense: Final Defense"
+>
+    <img
+                                                            src="../../images/project/final defense.jpg"
+                                                            alt="Final Defense"
+                                                            class="project-timeline-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                                <div class="project-timeline__copy">
+                                                    <h3>Final Defense</h3>
+                                                    <p>Presented evaluation results, deployment outcomes, and conclusions from the six-week pilot run.</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                                                            <li class="project-timeline__item glass-card" data-reveal style="--reveal-delay: 0.2s">
+                                            <div class="project-timeline__marker">
+                                                <span class="project-timeline__phase">05</span>
+                                            </div>
+                                            <div class="project-timeline__content">
+                                                <div class="project-timeline__media">
+                                                    <button
+    type="button"
+    class="lightbox-trigger project-timeline-trigger"
+    data-lightbox-trigger
+    data-image="../../images/project/deployment.jpg"
+    data-title="System Deployment"
+    data-caption="NAVISTFIND deployed at Carmen National High School for real-world use by students and staff."
+    aria-label="View System Deployment: System Deployment"
+>
+    <img
+                                                            src="../../images/project/deployment.jpg"
+                                                            alt="System Deployment"
+                                                            class="project-timeline-image"
+                                                            loading="lazy"
+                                                        >
+    <span class="lightbox-trigger__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+    </span>
+</button>
+                                                </div>
+                                                <div class="project-timeline__copy">
+                                                    <h3>System Deployment</h3>
+                                                    <p>NAVISTFIND deployed at Carmen National High School for real-world use by students and staff.</p>
+                                                </div>
+                                            </div>
+                                        </li>
+                                                                    </ol>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="team"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">VIII</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Development Team</h2>
+                            <p class="project-section__lead">Organizational structure and assigned responsibilities for the NAVISTFIND capstone group.</p>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-team-grid">
+                                                                            <article class="project-team-member glass-card">
+    <div class="project-team-member__header">
+        <div class="project-team-member__avatar-wrap">
+                            <img
+                    src="../../images/team/michelle-matillosa.png"
+                    alt="Michelle E. Matillosa"
+                    class="project-team-member__avatar"
+                    loading="lazy"
+                >
+                    </div>
+        <div class="project-team-member__identity min-w-0">
+            <p class="project-team-member__role">Project Manager</p>
+            <h3 class="project-team-member__name">Michelle E. Matillosa</h3>
+        </div>
+    </div>
+
+    <p class="project-team-member__focus">Task coordination · Timeline · Team leadership</p>
+
+                    <a
+            href="https://michelle-matillosa-dev.github.io/michelle_matillosa_portfolio/"
+             target="_blank" rel="noopener noreferrer"             class="project-team-member__link"
+        >
+            Portfolio
+            <span aria-hidden="true">↗</span>
+        </a>
+    </article>
+                                                                            <article class="project-team-member glass-card">
+    <div class="project-team-member__header">
+        <div class="project-team-member__avatar-wrap">
+                            <img
+                    src="../../images/team/angel-basillote.png"
+                    alt="Angel Rose D. Basillote"
+                    class="project-team-member__avatar"
+                    loading="lazy"
+                >
+                    </div>
+        <div class="project-team-member__identity min-w-0">
+            <p class="project-team-member__role">System Developer</p>
+            <h3 class="project-team-member__name">Angel Rose D. Basillote</h3>
+        </div>
+    </div>
+
+    <p class="project-team-member__focus">Backend · API integration · AI/NLP modules</p>
+
+                    <a
+            href="../../index.html#about"
+                        class="project-team-member__link"
+        >
+            Profile
+            <span aria-hidden="true">→</span>
+        </a>
+    </article>
+                                                                            <article class="project-team-member glass-card">
+    <div class="project-team-member__header">
+        <div class="project-team-member__avatar-wrap">
+                            <img
+                    src="../../images/team/alliah-colecha.jpg"
+                    alt="Alliah A. Colecha"
+                    class="project-team-member__avatar"
+                    loading="lazy"
+                >
+                    </div>
+        <div class="project-team-member__identity min-w-0">
+            <p class="project-team-member__role">System Analyst</p>
+            <h3 class="project-team-member__name">Alliah A. Colecha</h3>
+        </div>
+    </div>
+
+    <p class="project-team-member__focus">Requirements gathering · System analysis · Documentation</p>
+
+                    <a
+            href="https://alliahcolecha-portfolio.netlify.app/"
+             target="_blank" rel="noopener noreferrer"             class="project-team-member__link"
+        >
+            Portfolio
+            <span aria-hidden="true">↗</span>
+        </a>
+    </article>
+                                                                            <article class="project-team-member glass-card">
+    <div class="project-team-member__header">
+        <div class="project-team-member__avatar-wrap">
+                            <img
+                    src="../../images/team/jhoceyl-masong.png"
+                    alt="Jhoceyl Jane P. Masong"
+                    class="project-team-member__avatar"
+                    loading="lazy"
+                >
+                    </div>
+        <div class="project-team-member__identity min-w-0">
+            <p class="project-team-member__role">System Designer</p>
+            <h3 class="project-team-member__name">Jhoceyl Jane P. Masong</h3>
+        </div>
+    </div>
+
+    <p class="project-team-member__focus">UI/UX design · Figma mockups · User experience</p>
+
+                    <a
+            href="https://jhoceyjanemasong.netlify.app/"
+             target="_blank" rel="noopener noreferrer"             class="project-team-member__link"
+        >
+            Portfolio
+            <span aria-hidden="true">↗</span>
+        </a>
+    </article>
+                                                                    </div>
+
+                                                                    <div class="project-credits mt-8">
+                                        <article class="project-credit-card glass-card">
+                                            <p class="project-credit-card__role">Project Adviser</p>
+                                            <h3 class="project-credit-card__name">Sir Jay Gulanes Jr.</h3>
+                                            <p class="project-credit-card__text">Provided guidance throughout planning, development, implementation, and deployment of NAVISTFIND.</p>
+                                        </article>
+
+                                                                                    <article class="project-credit-card glass-card">
+                                                <p class="project-credit-card__role">Defense Panel</p>
+                                                <ul class="project-credit-card__list">
+                                                                                                            <li>Ma’am Hazel Gameng</li>
+                                                                                                            <li>Ma’am Hannah Mae Lolong</li>
+                                                                                                            <li>Sir Gleene B. Lagura</li>
+                                                                                                    </ul>
+                                            </article>
+                                                                            </div>
+    </div>
+</section>
+                        
+                                                    <section
+    class="project-section mt-14"
+     id="keywords"     data-reveal
+>
+    <header class="project-section__header">
+        <div class="project-section__marker">
+            <span class="project-section__index">IX</span>
+        </div>
+        <div class="project-section__titles min-w-0 flex-1">
+            <h2 class="project-section__title">Index Keywords</h2>
+                    </div>
+    </header>
+    <div class="project-section__body">
+        <div class="project-keywords glass-card">
+                                                                            <span class="project-keywords__item">Lost and Found Management</span>
+                                                                            <span class="project-keywords__item">Artificial Intelligence</span>
+                                                                            <span class="project-keywords__item">Natural Language Processing</span>
+                                                                            <span class="project-keywords__item">Augmented Reality Navigation</span>
+                                                                            <span class="project-keywords__item">Recommendation System</span>
+                                                                    </div>
+    </div>
+</section>
+                        
+                        <footer class="project-doc-footer" data-reveal>
+                            <div class="project-doc-footer__rule" aria-hidden="true"></div>
+                            <p class="project-doc-footer__note">
+                                End of documentation for NAVISTFIND.
+                            </p>
+                            <a href="../../index.html#projects" class="primary-button project-doc-footer__cta">
+                                Return to Projects
+                            </a>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+        </div>
+
+        <div
+            id="image-lightbox"
+            class="lightbox pointer-events-none opacity-0"
+            aria-hidden="true"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="lightbox-title"
+        >
+            <button
+                type="button"
+                class="lightbox__backdrop"
+                data-lightbox-close
+                aria-label="Close image preview"
+            ></button>
+            <div class="lightbox__dialog glass-card">
+                <button
+                    type="button"
+                    class="lightbox__close"
+                    data-lightbox-close
+                    aria-label="Close preview"
+                >
+                    ✕
+                </button>
+                <img id="lightbox-image" src="" alt="" class="lightbox__image">
+                <div id="lightbox-meta" class="lightbox__meta mt-4 hidden">
+                    <p id="lightbox-title" class="text-lg font-semibold text-[var(--color-heading)]"></p>
+                    <p id="lightbox-caption" class="mt-1 text-sm text-[var(--color-text-soft)]"></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+
