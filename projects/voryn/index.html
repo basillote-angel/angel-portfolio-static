@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <script>
+            (function () {
+                const storageKey = 'portfolio-theme';
+                const stored = localStorage.getItem(storageKey);
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                const theme = stored === 'light' || stored === 'dark'
+                    ? stored
+                    : (prefersLight ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            })();
+        </script>
+        <title>Voryn | AI Lead-to-Appointment Automation</title>
+        <meta name="description" content="Voryn is an independent portfolio case study for an AI-assisted lead-to-appointment automation system built with n8n, Supabase, Gemini, and Calendly.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="../voryn/index.html">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Voryn | AI Lead-to-Appointment Automation">
+        <meta property="og:description" content="An AI-assisted workflow that moves service-business inquiries toward qualified appointments.">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="Voryn | AI Lead-to-Appointment Automation">
+        <meta name="twitter:description" content="An AI-assisted workflow that moves service-business inquiries toward qualified appointments.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="preload" as="style" href="../../build/assets/app-CosTWDnS.css"><link rel="modulepreload" as="script" href="../../build/assets/app-Kvi1NVG-.js"><link rel="stylesheet" href="../../build/assets/app-CosTWDnS.css"><script type="module" src="../../build/assets/app-Kvi1NVG-.js"></script>
+    </head>
+    <body class="bg-[var(--color-bg)] text-[var(--color-text)] antialiased">
+        <div class="reload-curtain" aria-hidden="true">
+            <span class="curtain-bar"></span><span class="curtain-bar"></span><span class="curtain-bar"></span>
+            <span class="curtain-bar"></span><span class="curtain-bar"></span><span class="curtain-bar"></span>
+        </div>
+        <div class="site-shell">
+            <header class="project-detail-nav fixed inset-x-0 top-0 z-50">
+                <div class="project-detail-nav__inner">
+                    <div class="project-detail-nav__bar mx-auto flex w-full max-w-7xl items-center justify-between gap-2">
+                        <a href="../../index.html#projects" class="project-detail-nav__back glass-card lg:hidden"><span aria-hidden="true">&larr;</span><span>Projects</span></a>
+                        <nav class="project-detail-nav__crumbs glass-card hidden min-w-0 lg:flex lg:flex-1" aria-label="Breadcrumb">
+                            <a href="../../index.html#home" class="project-detail-nav__link">Portfolio</a>
+                            <span class="project-detail-nav__sep" aria-hidden="true">/</span>
+                            <a href="../../index.html#projects" class="project-detail-nav__link">Projects</a>
+                            <span class="project-detail-nav__sep" aria-hidden="true">/</span>
+                            <span class="project-detail-nav__current">Voryn</span>
+                        </nav>
+                        <div class="project-detail-nav__actions shrink-0">
+                            <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="true" aria-label="Switch to light mode">
+                                <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12m0-16h1.5V2H12v2m0 18h1.5V22H12v-2M4.22 4.22l1.06 1.06L4.22 6.34 3.16 5.28zm15.56 15.56 1.06 1.06 1.06-1.06-1.06-1.06zm0-13.12 1.06-1.06 1.06 1.06-1.06 1.06zM4.22 19.78l1.06-1.06L4.22 17.66 3.16 18.72zM2 12h2v1.5H2zm18 0h2v1.5h-2z"/></svg>
+                                <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a7 7 0 0 1-8.9-8.9A9 9 0 0 0 12 3"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="project-detail-page">
+                <div class="project-detail-page__frame">
+                    <div class="project-case-study mx-auto max-w-7xl min-w-0">
+                        <header class="project-doc-header" data-reveal>
+                            <p class="project-doc-header__type">Independent Automation Project</p>
+                            <div class="project-doc-header__rule" aria-hidden="true"></div>
+                            <div class="project-doc-header__hero glass-card">
+                                <div class="project-doc-header__grid">
+                                    <div class="project-doc-header__brand">
+                                        <div class="project-doc-header__logo-wrap flex items-center justify-center">
+                                            <span class="text-3xl font-semibold tracking-[0.18em] text-[var(--color-heading)]">V</span>
+                                        </div>
+                                        <span class="project-doc-header__tag">Voryn</span>
+                                    </div>
+                                    <div class="project-doc-header__content">
+                                        <p class="project-doc-header__institution">Fictional client scenario · Service-business automation</p>
+                                        <h1 class="project-doc-header__title">AI-Assisted Lead-to-Appointment Automation</h1>
+                                        <p class="project-doc-header__subtitle">A practical n8n system that moves a lead from initial inquiry toward qualification, human-approved response, and appointment scheduling.</p>
+                                        <dl class="project-doc-facts">
+                                            <div class="project-doc-facts__item"><dt>Project Type</dt><dd>Independent portfolio project</dd></div>
+                                            <div class="project-doc-facts__item"><dt>Primary Goal</dt><dd>Turn inquiries into qualified appointments</dd></div>
+                                            <div class="project-doc-facts__item"><dt>Current Stage</dt><dd>End-to-end testing and portfolio preparation</dd></div>
+                                        </dl>
+                                        <div class="project-doc-stack">
+                                            <span class="project-doc-stack__pill">n8n</span><span class="project-doc-stack__pill">Supabase</span><span class="project-doc-stack__pill">Gemini</span><span class="project-doc-stack__pill">Calendly</span><span class="project-doc-stack__pill">Webhooks</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </header>
+
+                        <div class="project-case-study__layout mt-8 sm:mt-12 lg:mt-14">
+                            <aside class="project-toc glass-card" aria-label="Page sections">
+                                <p class="project-toc__label">Contents</p>
+                                <ol class="project-toc__list">
+                                    <li><a href="#overview" class="project-toc__link">Overview</a></li>
+                                    <li><a href="#workflow" class="project-toc__link">Workflow</a></li>
+                                    <li><a href="#demonstration" class="project-toc__link">Demonstration</a></li>
+                                    <li><a href="#boundaries" class="project-toc__link">AI Boundaries</a></li>
+                                    <li><a href="#architecture" class="project-toc__link">Architecture</a></li>
+                                    <li><a href="#status" class="project-toc__link">Status</a></li>
+                                </ol>
+                            </aside>
+
+                            <div class="project-case-study__main min-w-0">
+                                <section class="project-section mt-12" id="overview" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">I</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">The business problem</h2>
+                                            <p class="project-section__lead">A service business can lose time and consistency when every inquiry is handled manually.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="project-prose glass-card">
+                                            <p class="project-prose__label">Why Voryn exists</p>
+                                            <p class="project-prose__text">Website inquiries often require repeated review, data entry, qualification, responses, follow-up, and appointment coordination. Voryn explores how those steps can become one traceable workflow while keeping human judgment in the right places.</p>
+                                        </div>
+                                        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                                            <div class="project-prose glass-card"><p class="project-prose__label">Challenge</p><p class="project-prose__text">Reduce delays, inconsistent qualification, missed follow-ups, and scheduling friction.</p></div>
+                                            <div class="project-prose glass-card"><p class="project-prose__label">Design principle</p><p class="project-prose__text">Automate deterministic work, use AI where language understanding helps, and escalate decisions that require people.</p></div>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="workflow" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">II</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">The lead-to-appointment workflow</h2>
+                                            <p class="project-section__lead">A complete journey from inquiry capture to confirmed appointment.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="project-keywords glass-card">
+                                            <span class="project-keywords__item">01 · Capture</span><span class="project-keywords__item">02 · Validate</span><span class="project-keywords__item">03 · Store</span><span class="project-keywords__item">04 · Analyze</span><span class="project-keywords__item">05 · Score</span><span class="project-keywords__item">06 · Route</span><span class="project-keywords__item">07 · Respond</span><span class="project-keywords__item">08 · Approve</span><span class="project-keywords__item">09 · Follow up</span><span class="project-keywords__item">10 · Book</span><span class="project-keywords__item">11 · Confirm</span>
+                                        </div>
+                                        <div class="project-prose glass-card mt-6">
+                                            <p class="project-prose__label">Demonstration journey</p>
+                                            <p class="project-prose__text">A sanitized fictional lead such as Maria Santos enters through a webhook, is validated and stored in Supabase, analyzed by Gemini, scored with deterministic rules, routed for notification, and moved through human-approved response and Calendly scheduling.</p>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="demonstration" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">III</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">Workflow demonstration</h2>
+                                            <p class="project-section__lead">A screen recording of the Voryn automation workflow in action.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <figure class="project-showcase-card glass-card mb-8">
+                                            <div class="project-showcase-card__label-bar">
+                                                <span class="project-showcase-card__fig">Project Walkthrough</span>
+                                                <span class="project-showcase-card__name">Screen Recording</span>
+                                            </div>
+                                            <div class="project-showcase-image-shell">
+                                                <div class="project-showcase-card__media" style="aspect-ratio: 16 / 9;">
+                                                    <video class="block h-full w-full" controls preload="metadata">
+                                                        <source src="../../images/Screen%20Recording%202026-10-10%20010843.mp4" type="video/mp4">
+                                                        Your browser does not support video playback.
+                                                    </video>
+                                                </div>
+                                            </div>
+                                            <figcaption class="project-showcase-caption">
+                                                <p>Recorded walkthrough of the lead-to-appointment automation process. The demonstration uses the project’s workflow environment and should be viewed together with the architecture and boundary notes above.</p>
+                                            </figcaption>
+                                        </figure>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="boundaries" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">IV</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">AI with human boundaries</h2>
+                                            <p class="project-section__lead">The system uses AI as an assistant, not as an unrestricted decision-maker.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="grid gap-4 sm:grid-cols-3">
+                                            <div class="project-prose glass-card"><p class="project-prose__label">AI assists</p><p class="project-prose__text">Natural-language understanding, information extraction, summarization, classification assistance, and response drafting.</p></div>
+                                            <div class="project-prose glass-card"><p class="project-prose__label">Rules decide</p><p class="project-prose__text">Validation, score calculation, lead classification, routing, state updates, and follow-up limits.</p></div>
+                                            <div class="project-prose glass-card"><p class="project-prose__label">People review</p><p class="project-prose__text">Complex requests, pricing, negotiation, unusual situations, and important customer communication.</p></div>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="architecture" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">V</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">Technical architecture</h2>
+                                            <p class="project-section__lead">The tools are connected around a clear workflow and a traceable lead state.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="project-keywords glass-card">
+                                            <span class="project-keywords__item">n8n · Orchestration</span><span class="project-keywords__item">Supabase · Storage</span><span class="project-keywords__item">Gemini · Analysis</span><span class="project-keywords__item">Calendly · Scheduling</span><span class="project-keywords__item">HTTP · Webhooks</span><span class="project-keywords__item">Email · Notifications</span>
+                                        </div>
+                                        <div class="project-prose glass-card mt-6">
+                                            <p class="project-prose__label">Reliability by design</p>
+                                            <p class="project-prose__text">Validation happens before processing, important communication has a human approval boundary, and reliability work includes retries, fallbacks, logging, security review, and end-to-end testing.</p>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="status" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">VI</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">Current status and reflection</h2>
+                                            <p class="project-section__lead">The case study separates verified progress from planned production work.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="project-prose glass-card">
+                                            <p class="project-prose__label">Current status</p>
+                                            <p class="project-prose__text">The documented workflow covers lead intake, validation, storage, AI analysis, classification, routing, response drafting, human approval, follow-up, and appointment progression. End-to-end testing, security evidence, deployment, and monitoring remain part of the project roadmap.</p>
+                                        </div>
+                                        <div class="project-prose glass-card mt-6">
+                                            <p class="project-prose__label">What I learned</p>
+                                            <p class="project-prose__text">Voryn reinforced that effective automation is more than connecting tools. It requires clear business states, reliable data movement, responsible AI boundaries, human ownership, and planning for failure as well as success.</p>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                <div class="mt-14 flex flex-wrap gap-3">
+                                    <a href="../../index.html#projects" class="secondary-button">Back to projects</a>
+                                    <a href="../../index.html#contact" class="primary-button">Discuss an automation project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+</html>
