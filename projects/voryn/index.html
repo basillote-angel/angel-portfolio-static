@@ -82,6 +82,10 @@
                                         <div class="project-doc-stack">
                                             <span class="project-doc-stack__pill">n8n</span><span class="project-doc-stack__pill">Supabase</span><span class="project-doc-stack__pill">Gemini</span><span class="project-doc-stack__pill">Calendly</span><span class="project-doc-stack__pill">Webhooks</span>
                                         </div>
+                                        <div class="mt-8 flex flex-wrap gap-3">
+                                            <a href="#workflow" class="primary-button">Explore workflow</a>
+                                            <a href="#implementation" class="secondary-button">View implementation</a>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -92,11 +96,10 @@
                                 <p class="project-toc__label">Contents</p>
                                 <ol class="project-toc__list">
                                     <li><a href="#overview" class="project-toc__link">Overview</a></li>
-                                    <li><a href="#workflow" class="project-toc__link">Workflow</a></li>
-                                    <li><a href="#demonstration" class="project-toc__link">Demonstration</a></li>
-                                    <li><a href="#boundaries" class="project-toc__link">AI Boundaries</a></li>
-                                    <li><a href="#architecture" class="project-toc__link">Architecture</a></li>
-                                    <li><a href="#status" class="project-toc__link">Status</a></li>
+                                    <li><a href="#workflow" class="project-toc__link">Complete Workflow</a></li>
+                                    <li><a href="#explorer" class="project-toc__link">How the Workflow Works</a></li>
+                                    <li><a href="#boundaries" class="project-toc__link">Human-in-the-Loop</a></li>
+                                    <li><a href="#implementation" class="project-toc__link">Implementation</a></li>
                                 </ol>
                             </aside>
 
@@ -105,18 +108,40 @@
                                     <header class="project-section__header">
                                         <div class="project-section__marker"><span class="project-section__index">I</span></div>
                                         <div class="project-section__titles min-w-0 flex-1">
-                                            <h2 class="project-section__title">The business problem</h2>
-                                            <p class="project-section__lead">A service business can lose time and consistency when every inquiry is handled manually.</p>
+                                            <h2 class="project-section__title">From Manual Processes to Smart Automation</h2>
+                                            <p class="project-section__lead">The comparison illustrates how Voryn transforms a traditional, manual inquiry-handling process into a more organized and automated workflow.</p>
                                         </div>
                                     </header>
                                     <div class="project-section__body">
-                                        <div class="project-prose glass-card">
-                                            <p class="project-prose__label">Why Voryn exists</p>
-                                            <p class="project-prose__text">Website inquiries often require repeated review, data entry, qualification, responses, follow-up, and appointment coordination. Voryn explores how those steps can become one traceable workflow while keeping human judgment in the right places.</p>
-                                        </div>
-                                        <div class="mt-6 grid gap-4 sm:grid-cols-2">
-                                            <div class="project-prose glass-card"><p class="project-prose__label">Challenge</p><p class="project-prose__text">Reduce delays, inconsistent qualification, missed follow-ups, and scheduling friction.</p></div>
-                                            <div class="project-prose glass-card"><p class="project-prose__label">Design principle</p><p class="project-prose__text">Automate deterministic work, use AI where language understanding helps, and escalate decisions that require people.</p></div>
+                                        <figure class="mb-8">
+                                            <div class="project-showcase-image-shell">
+                                                <div class="project-showcase-card__media" style="aspect-ratio: 1752 / 897;">
+                                                    <button
+                                                        type="button"
+                                                        class="lightbox-trigger project-showcase-trigger"
+                                                        data-lightbox-trigger
+                                                        data-image="../../images/project/voryn%20automation/Before%20and%20After%20Automation%20Workflow.png"
+                                                        data-title="Before and After Automation Workflow"
+                                                        data-caption="Comparison of the manual inquiry process and the streamlined Voryn automation workflow."
+                                                        aria-label="View Before and After Automation Workflow"
+                                                    >
+                                                        <img
+                                                            src="../../images/project/voryn%20automation/Before%20and%20After%20Automation%20Workflow.png"
+                                                            alt="Before and after comparison of the Voryn automation workflow"
+                                                            class="project-showcase-image"
+                                                            loading="lazy"
+                                                        >
+                                                        <span class="lightbox-trigger__hint" aria-hidden="true">
+                                                            <svg viewBox="0 0 24 24" class="lightbox-trigger__icon"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+                                                        </span                                                        >
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </figure>
+                                        <div class="space-y-5">
+                                            <p class="project-prose__text">Every step requires manual effort, from reviewing customer inquiries and entering information to managing follow-ups and coordinating appointments. This can result in delayed responses, inconsistent processes, and missed opportunities.</p>
+                                            <p class="project-prose__text">Voryn connects these tasks into one streamlined process. Incoming inquiries are automatically processed, AI assists in evaluating information, and important responses remain subject to human approval. Once approved, customers can schedule appointments through Calendly, while booking events trigger the confirmation process.</p>
+                                            <p class="project-prose__text">By combining automation, AI assistance, and human oversight, Voryn creates a more consistent and traceable journey from the first inquiry to the confirmed appointment.</p>
                                         </div>
                                     </div>
                                 </section>
@@ -130,42 +155,56 @@
                                         </div>
                                     </header>
                                     <div class="project-section__body">
-                                        <div class="project-keywords glass-card">
-                                            <span class="project-keywords__item">01 · Capture</span><span class="project-keywords__item">02 · Validate</span><span class="project-keywords__item">03 · Store</span><span class="project-keywords__item">04 · Analyze</span><span class="project-keywords__item">05 · Score</span><span class="project-keywords__item">06 · Route</span><span class="project-keywords__item">07 · Respond</span><span class="project-keywords__item">08 · Approve</span><span class="project-keywords__item">09 · Follow up</span><span class="project-keywords__item">10 · Book</span><span class="project-keywords__item">11 · Confirm</span>
-                                        </div>
-                                        <div class="project-prose glass-card mt-6">
-                                            <p class="project-prose__label">Demonstration journey</p>
-                                            <p class="project-prose__text">A sanitized fictional lead such as Maria Santos enters through a webhook, is validated and stored in Supabase, analyzed by Gemini, scored with deterministic rules, routed for notification, and moved through human-approved response and Calendly scheduling.</p>
-                                        </div>
-                                    </div>
-                                </section>
-
-                                <section class="project-section mt-14" id="demonstration" data-reveal>
-                                    <header class="project-section__header">
-                                        <div class="project-section__marker"><span class="project-section__index">III</span></div>
-                                        <div class="project-section__titles min-w-0 flex-1">
-                                            <h2 class="project-section__title">Workflow demonstration</h2>
-                                            <p class="project-section__lead">A screen recording of the Voryn automation workflow in action.</p>
-                                        </div>
-                                    </header>
-                                    <div class="project-section__body">
-                                        <figure class="project-showcase-card glass-card mb-8">
+                                        <figure class="project-showcase-card glass-card mt-8 mb-8">
                                             <div class="project-showcase-card__label-bar">
-                                                <span class="project-showcase-card__fig">Project Walkthrough</span>
-                                                <span class="project-showcase-card__name">Screen Recording</span>
+                                                <span class="project-showcase-card__fig">Complete Workflow</span>
+                                                <span class="project-showcase-card__name">Full System Recording</span>
                                             </div>
                                             <div class="project-showcase-image-shell">
                                                 <div class="project-showcase-card__media" style="aspect-ratio: 16 / 9;">
                                                     <video class="block h-full w-full" controls preload="metadata">
-                                                        <source src="../../images/Screen%20Recording%202026-10-10%20010843.mp4" type="video/mp4">
+                                                        <source src="../../images/project/voryn%20automation/Screen%20Recording%202026-10-10%20010843.mp4" type="video/mp4">
                                                         Your browser does not support video playback.
                                                     </video>
                                                 </div>
                                             </div>
                                             <figcaption class="project-showcase-caption">
-                                                <p>Recorded walkthrough of the lead-to-appointment automation process. The demonstration uses the project’s workflow environment and should be viewed together with the architecture and boundary notes above.</p>
+                                                <p>This recording shows the complete lead-to-appointment workflow in the project environment, including the connected stages that move an inquiry toward appointment handling.</p>
                                             </figcaption>
                                         </figure>
+                                    </div>
+                                </section>
+
+                                <section class="project-section mt-14" id="explorer" data-reveal>
+                                    <header class="project-section__header">
+                                        <div class="project-section__marker"><span class="project-section__index">III</span></div>
+                                        <div class="project-section__titles min-w-0 flex-1">
+                                            <h2 class="project-section__title">How the Workflow Works</h2>
+                                            <p class="project-section__lead">Follow the seven practical stages that move an inquiry from capture to appointment confirmation.</p>
+                                        </div>
+                                    </header>
+                                    <div class="project-section__body">
+                                        <div class="project-prose glass-card" data-workflow-details aria-live="polite">
+                                            <figure class="project-showcase-card glass-card mb-8">
+                                                <div class="project-showcase-card__label-bar">
+                                                    <span class="project-showcase-card__fig" data-workflow-image-stage>Capture &amp; validate</span>
+                                                    <span class="project-showcase-card__name">Workflow screenshot</span>
+                                                </div>
+                                                <div class="project-showcase-image-shell">
+                                                    <div class="project-showcase-card__media" style="aspect-ratio: 16 / 9;">
+                                                        <img src="../../images/project/voryn%20automation/workflow-01-capture-validation.png" alt="Voryn lead intake and validation workflow" class="project-showcase-image" data-workflow-image>
+                                                    </div>
+                                                </div>
+                                            </figure>
+                                            <p class="project-prose__label" data-workflow-title>Capture &amp; validate</p>
+                                            <p class="project-prose__text" data-workflow-description>A website inquiry reaches n8n through the lead webhook. The workflow normalizes the submission, checks required fields and allowed services, and returns a validation response when information is incomplete or invalid.</p>
+                                            <p class="mt-4 text-sm text-[var(--color-accent)]" data-workflow-integration>Integration: Webhook + n8n validation</p>
+                                            <p class="mt-3 text-sm text-[var(--color-text-soft)]" data-workflow-io>Input: Website inquiry · Output: Validated lead or validation response</p>
+                                            <div class="mt-6 flex flex-wrap gap-3">
+                                                <button type="button" class="secondary-button" data-workflow-previous disabled>Previous</button>
+                                                <button type="button" class="primary-button" data-workflow-next>Next stage</button>
+                                            </div>
+                                        </div>
                                     </div>
                                 </section>
 
@@ -173,54 +212,37 @@
                                     <header class="project-section__header">
                                         <div class="project-section__marker"><span class="project-section__index">IV</span></div>
                                         <div class="project-section__titles min-w-0 flex-1">
-                                            <h2 class="project-section__title">AI with human boundaries</h2>
-                                            <p class="project-section__lead">The system uses AI as an assistant, not as an unrestricted decision-maker.</p>
+                                            <h2 class="project-section__title">Human Review Before Customer Communication</h2>
+                                            <p class="project-section__lead">Voryn uses a Human-in-the-Loop process so AI-assisted customer communication remains reviewable and controlled.</p>
                                         </div>
                                     </header>
                                     <div class="project-section__body">
-                                        <div class="grid gap-4 sm:grid-cols-3">
-                                            <div class="project-prose glass-card"><p class="project-prose__label">AI assists</p><p class="project-prose__text">Natural-language understanding, information extraction, summarization, classification assistance, and response drafting.</p></div>
-                                            <div class="project-prose glass-card"><p class="project-prose__label">Rules decide</p><p class="project-prose__text">Validation, score calculation, lead classification, routing, state updates, and follow-up limits.</p></div>
-                                            <div class="project-prose glass-card"><p class="project-prose__label">People review</p><p class="project-prose__text">Complex requests, pricing, negotiation, unusual situations, and important customer communication.</p></div>
+                                        <figure class="project-showcase-card overflow-hidden">
+                                            <img src="../../images/project/voryn%20automation/AI%20Draft%20Approval%20Loop.png" alt="AI draft approval loop showing an inquiry being analyzed, reviewed by a human, approved or revised, and then sent to the customer." class="block h-auto w-full" loading="lazy">
+                                        </figure>
+                                        <div class="mt-6 space-y-4">
+                                            <p class="project-prose__text">Voryn incorporates a Human-in-the-Loop (HITL) process to maintain human oversight over AI-assisted customer communication. When a customer inquiry is received, the AI analyzes the submitted information and prepares a response draft based on the available context.</p>
+                                            <p class="project-prose__text">Rather than sending the generated response immediately, the system presents it for human review and approval. The reviewer evaluates the proposed response to ensure that the information is appropriate, accurate, and aligned with the customer's inquiry. If the response is approved, the automation proceeds with sending the message and updating the corresponding lead status. If changes are necessary, the reviewer can reject the draft, revise its content, and submit it for another review.</p>
+                                            <p class="project-prose__text">This approval cycle establishes a clear boundary between AI-generated recommendations and authorized customer-facing actions. AI assists with information processing and response preparation, while human reviewers retain control over the final communication. Once approved, the automation handles the corresponding execution steps.</p>
                                         </div>
                                     </div>
                                 </section>
 
-                                <section class="project-section mt-14" id="architecture" data-reveal>
+                                <section class="project-section mt-14" id="implementation" data-reveal>
                                     <header class="project-section__header">
                                         <div class="project-section__marker"><span class="project-section__index">V</span></div>
                                         <div class="project-section__titles min-w-0 flex-1">
-                                            <h2 class="project-section__title">Technical architecture</h2>
-                                            <p class="project-section__lead">The tools are connected around a clear workflow and a traceable lead state.</p>
+                                            <h2 class="project-section__title">Behind the Automation</h2>
+                                            <p class="project-section__lead">How the technologies work together to power Voryn's lead-to-appointment workflow.</p>
                                         </div>
                                     </header>
                                     <div class="project-section__body">
-                                        <div class="project-keywords glass-card">
-                                            <span class="project-keywords__item">n8n · Orchestration</span><span class="project-keywords__item">Supabase · Storage</span><span class="project-keywords__item">Gemini · Analysis</span><span class="project-keywords__item">Calendly · Scheduling</span><span class="project-keywords__item">HTTP · Webhooks</span><span class="project-keywords__item">Email · Notifications</span>
-                                        </div>
-                                        <div class="project-prose glass-card mt-6">
-                                            <p class="project-prose__label">Reliability by design</p>
-                                            <p class="project-prose__text">Validation happens before processing, important communication has a human approval boundary, and reliability work includes retries, fallbacks, logging, security review, and end-to-end testing.</p>
-                                        </div>
-                                    </div>
-                                </section>
-
-                                <section class="project-section mt-14" id="status" data-reveal>
-                                    <header class="project-section__header">
-                                        <div class="project-section__marker"><span class="project-section__index">VI</span></div>
-                                        <div class="project-section__titles min-w-0 flex-1">
-                                            <h2 class="project-section__title">Current status and reflection</h2>
-                                            <p class="project-section__lead">The case study separates verified progress from planned production work.</p>
-                                        </div>
-                                    </header>
-                                    <div class="project-section__body">
-                                        <div class="project-prose glass-card">
-                                            <p class="project-prose__label">Current status</p>
-                                            <p class="project-prose__text">The documented workflow covers lead intake, validation, storage, AI analysis, classification, routing, response drafting, human approval, follow-up, and appointment progression. End-to-end testing, security evidence, deployment, and monitoring remain part of the project roadmap.</p>
-                                        </div>
-                                        <div class="project-prose glass-card mt-6">
-                                            <p class="project-prose__label">What I learned</p>
-                                            <p class="project-prose__text">Voryn reinforced that effective automation is more than connecting tools. It requires clear business states, reliable data movement, responsible AI boundaries, human ownership, and planning for failure as well as success.</p>
+                                        <figure class="project-showcase-card overflow-hidden">
+                                            <img src="../../images/project/voryn%20automation/Automated%20Event-to-Appointment%20Workflow.png" alt="Automated event-to-appointment workflow showing how Voryn connects incoming events, lead processing, AI analysis, human review, and scheduling." class="block h-auto w-full" loading="lazy">
+                                        </figure>
+                                        <div class="mt-6 space-y-4">
+                                            <p class="project-prose__text">Voryn uses n8n as its central automation platform to coordinate communication between connected services. Incoming events are received through webhooks and processed through defined workflow steps. Gemini supports AI-assisted information analysis, while Supabase manages lead information and records. Calendly handles appointment scheduling, and email integrations support customer notifications.</p>
+                                            <p class="project-prose__text">These services work together through API connections and automated event handling, allowing information to move between different stages of the process. This architecture provides a structured approach to managing inquiries, processing lead information, and coordinating appointment-related activities.</p>
                                         </div>
                                     </div>
                                 </section>
@@ -229,11 +251,55 @@
                                     <a href="../../index.html#projects" class="secondary-button">Back to projects</a>
                                     <a href="../../index.html#contact" class="primary-button">Discuss an automation project</a>
                                 </div>
+                                <div class="project-prose glass-card mt-8">
+                                    <p class="project-prose__label">Let’s build smarter workflows</p>
+                                    <p class="project-prose__text">I develop automation solutions that connect tools, streamline processes, and simplify everyday operations.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </main>
         </div>
+        <script>
+            (function () {
+                const title = document.querySelector('[data-workflow-title]');
+                const description = document.querySelector('[data-workflow-description]');
+                const integration = document.querySelector('[data-workflow-integration]');
+                const io = document.querySelector('[data-workflow-io]');
+                const image = document.querySelector('[data-workflow-image]');
+                const imageStage = document.querySelector('[data-workflow-image-stage]');
+                const previous = document.querySelector('[data-workflow-previous]');
+                const next = document.querySelector('[data-workflow-next]');
+                let active = 0;
+                const stages = [
+                    ['Capture & validate', 'A website inquiry reaches n8n through the lead webhook. The workflow normalizes the submission, checks required fields and allowed services, and returns a validation response when information is incomplete or invalid.', 'Webhook + n8n validation', 'Website inquiry', 'Validated lead or validation response', 'workflow-01-capture-validation.png'],
+                    ['Store the lead', 'A valid submission is written to the Supabase leads table with its contact details, service request, budget, timeline, message, and NEW status.', 'Supabase', 'Validated lead', 'Stored lead record', 'workflow-02-store-lead.png'],
+                    ['Analyze with AI', 'Gemini interprets the lead message and returns structured analysis such as business type, intent, service fit, urgency, missing information, and confidence. The workflow validates the AI output before saving it.', 'Gemini + n8n code + Supabase', 'Stored lead and message', 'Saved AI analysis', 'workflow-03-analyze-ai.png'],
+                    ['Qualify & route', 'Deterministic scoring and classification rules produce a qualification result. The routing step sends the lead toward priority handling, follow-up, information requests, or manual review.', 'n8n business rules + Switch', 'AI analysis and lead data', 'Qualification route', 'workflow-04-qualify-route.png'],
+                    ['Draft & approve', 'Gemini prepares a response draft for the selected route. The draft is validated, then sent to the team for human approval before important customer communication continues.', 'Gemini + email approval', 'Qualification route', 'Reviewed response decision', 'workflow-05-draft-approve.png'],
+                    ['Follow up', 'After contact, n8n waits for the configured follow-up point, checks the current lead status, and alerts the team when another follow-up action is needed.', 'n8n Wait + Supabase + email', 'Lead status', 'Follow-up action or no action', 'workflow-06-follow-up.png'],
+                    ['Book & confirm', 'Calendly events are polled and matched to the lead. The appointment record is updated, the customer and internal team receive notifications, and reminders can be sent while the booking remains active.', 'Calendly API + Supabase + email', 'Calendly booking event', 'Confirmed appointment and reminders', 'workflow-07-book-confirm.png']
+                ];
+
+                function render(index) {
+                    active = index;
+                    const stage = stages[active];
+                    title.textContent = stage[0];
+                    imageStage.textContent = stage[0];
+                    description.textContent = stage[1];
+                    integration.textContent = 'Integration: ' + stage[2];
+                    io.textContent = 'Input: ' + stage[3] + ' · Output: ' + stage[4];
+                    image.src = '../../images/project/voryn%20automation/' + stage[5];
+                    image.alt = 'Voryn workflow screenshot for the ' + stage[0] + ' stage';
+                    previous.disabled = active === 0;
+                    next.disabled = active === stages.length - 1;
+                }
+
+                previous.addEventListener('click', () => render(Math.max(0, active - 1)));
+                next.addEventListener('click', () => render(Math.min(stages.length - 1, active + 1)));
+                render(0);
+            }());
+        </script>
     </body>
 </html>
